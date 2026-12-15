@@ -1,47 +1,37 @@
-## Hi there 👋
+Hi, I'm Orne! 👋
 
 
-# Hi there, I'm Orne! 👋 
+Data Analyst | BI Developer | Analytics Engineer
 
-## Data Engineer & Analytics Engineer | Industrial Engineering Student starting 2027(UBA)
+I turn messy, raw datasets into clean data models and clear, actionable dashboards. With a hands-on foundation in SQL, Python, and BI tools—and starting a Bachelor's in Industrial Engineering at UBA in 2027—I focus on process optimization and translating complex numbers into smart business decisions.
 
-I am a data professional with a hybrid background, mastering **Data Engineering** while leveraging principles of **Industrial Engineering** to design process-optimized, data-driven operations and complex business systems. 
+🛠 Core Tech Stack
 
-I specialize in building end-to-end data architectures, automated ingestion pipelines, and analytical environments that bridge the gap between technical engineering and strategic business value.
+• Languages & Libraries: SQL, Python (Pandas, Scikit-Learn, Matplotlib, Seaborn), R
+• Data Extraction & Cloud: BeautifulSoup, Selenium, Databricks, Azure, AWS
+• BI & Reporting: Power BI, Tableau, Advanced Excel
 
----
+📂 Featured Projects
 
-### 🛠️ Tech Stack & Skills
 
-- **Cloud & Big Data:** Databricks, Microsoft Azure, AWS
-- **Programming & Engineering:** Python (Pandas, Matplotlib), SQL, R, Web Scraping (BeautifulSoup/Selenium)
-- **BI & Data Visualization:** Power BI, Tableau, Advanced Excel
-- **Methodologies:** Process Optimization, Data Pipelines (ETL/ELT), Data Modeling
+📊 Business Intelligence & Dashboards
 
----
+• Hospitality Revenue & Pricing — Built an interactive Tableau dashboard to track operational efficiency, room occupancy, and dynamic pricing opportunities.
+• Data Industry Workforce Insights — Designed an executive Power BI report analyzing salary trends, job roles, and skill demand across global data teams.
 
-### 📂 Featured Projects
+🗄 SQL Cleaning & Exploratory Analysis
 
-#### 🚀 End-to-End Data Engineering & Scraping
-- **[Web Scraping & Data Processing](Web_Scraping_project_and_Panda.ipynb):** Automated web data extraction pipeline using Python and Pandas, delivering structured outputs for business analysis.
-- **[Automatic File Sorter](Automatic_File_Sorter_in_File_Explorer.ipynb):** Local automation script designed to optimize system workflows and file organization.
+• Global Layoffs Data Standardization — Wrote modular SQL queries to deduplicate records, standardize date/text fields, and enforce clean schemas.
+• Corporate Structure EDA — Conducted query-driven exploratory analysis to uncover industry-wide contraction trends and departmental patterns.
 
-#### 📊 Business Intelligence & Analytics
-- **[Hospitality Revenue & Dynamic Pricing](Data-Driven_Hospitality_Analytics_Revenue_&_Dynamic_Pricing_Optimization..twb):** Interactive Tableau dashboard focusing on operational efficiency, pricing optimization, and revenue management.
-- **[Data Professional Landscape Dashboard](Data_Professional_Landscape_Dashboard.pbix):** Advanced Power BI dashboard transforming complex industry datasets into actionable workforce insights.
+🚀 Python Automation & Web Scraping
 
-#### 🗄️ SQL Data Architecture & Cleaning
-- **[Global Layoffs Data Standardization](Project%20Data%20Cleaning%20%26%20Standardization%20of%20Global%20Layoffs.sql):** Advanced SQL scripts executing deep data cleaning, schema enforcement, and normalization.
-- **[Exploratory Data Analysis (EDA)](Project%20Data%20Cleaning%20%26%20Exploratory%20Data%20Analysis(EDA).sql):** Query-driven analysis to uncover hidden trend patterns in corporate structures.
+• Automated Web Extraction Pipeline — Created Python scraping scripts using BeautifulSoup and Pandas to collect and structure raw web data for analysis.
+• Workflow File Organizer — Developed a local Python automation utility to categorize and route files automatically.
 
----
+🌐 Languages & Availability
 
-### 🌐 Languages & Contact
-
-- **Languages:** Spanish (Native) | English (Fluent/Professional) | German (Elementary - A1)
-- **Looking for:** Remote or hybrid roles as a **Data Engineer**, **Analytics Engineer**, or **End-to-End Data Projects**.
-
-📫 **Connect with me on [(https://www.linkedin.com/in/ornengineer/)]()**
-<!--**orne-eng/orne-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. -->
-
+• Languages: Spanish (Native) • English (Fluent / Professional) • German (Elementary – A1)
+• Open to: Remote and hybrid roles as a Data Analyst, BI Developer, or Analytics Engineer.
+📫 Connect with me on LinkedIn
 
