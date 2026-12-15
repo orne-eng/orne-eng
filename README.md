@@ -15,16 +15,16 @@ I turn messy, raw datasets into clean data models and clear, actionable dashboar
 ### 📂 Featured Projects
 
 #### 📊 Business Intelligence & Dashboards
-* **Hospitality Revenue & Pricing** — Built an interactive Tableau dashboard to track operational efficiency, room occupancy, and dynamic pricing opportunities.
-* **Data Industry Workforce Insights** — Designed an executive Power BI report analyzing salary trends, job roles, and skill demand across global data teams.
+* **[Hospitality Revenue & Pricing](Tableau/)** — Built an interactive Tableau dashboard to track operational efficiency, room occupancy, and dynamic pricing opportunities.
+* **[Data Industry Workforce Insights](powerBI/README.MD)** — Designed an executive Power BI report analyzing salary trends, job roles, and skill demand across global data teams.
 
 #### 🗄 SQL Cleaning & Exploratory Analysis
-* **Global Layoffs Data Standardization** — Wrote modular SQL queries to deduplicate records, standardize date/text fields, and enforce clean schemas.
-* **Corporate Structure EDA** — Conducted query-driven exploratory analysis to uncover industry-wide contraction trends and departmental patterns.
+* **[Global Layoffs Data Standardization](sql-scripts/Project%20Data%20Cleaning%20%26%20Standardization%20of%20Global%20Layoffs.sql)** — Wrote modular SQL queries to deduplicate records, standardize date/text fields, and enforce clean schemas.
+* **[Corporate Structure EDA](sql-scripts/Project%20Data%20Cleaning%20%26%20Exploratory%20Data%20Analysis(EDA).sql)** — Conducted query-driven exploratory analysis to uncover industry-wide contraction trends and departmental patterns.
 
 #### 🚀 Python Automation & Web Scraping
-* **Automated Web Extraction Pipeline** — Created Python scraping scripts using BeautifulSoup and Pandas to collect and structure raw web data for analysis.
-* **Workflow File Organizer** — Developed a local Python automation utility to categorize and route files automatically.
+* **[Automated Web Extraction Pipeline](web_scraping%20_and_inspecting/Web_Scraping_project_and_Panda.ipynb)** — Created Python scraping scripts using BeautifulSoup and Pandas to collect and structure raw web data for analysis.
+* **[Workflow File Organizer](python-scripts/Automatic_File_Sorter_in_File_Explorer.ipynb)** — Developed a local Python automation utility to categorize and route files automatically.
 
 ---
 
@@ -32,4 +32,4 @@ I turn messy, raw datasets into clean data models and clear, actionable dashboar
 * **Languages:** Spanish (Native) • English (Fluent / Professional) | German (Elementary – A1)
 * **Open to:** Remote and hybrid roles as a **Data Analyst**, **BI Developer**, or **Analytics Engineer**.
 
-📫 **Connect with me on LinkedIn**
+📫 **[Connect with me on LinkedIn](https://www.linkedin.com/in/ornengineer/)**
