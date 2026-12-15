@@ -1,3 +1,5 @@
+
+
 Hi, I'm Orne! 👋
 
 
@@ -34,4 +36,3 @@ I turn messy, raw datasets into clean data models and clear, actionable dashboar
 • Languages: Spanish (Native) • English (Fluent / Professional) • German (Elementary – A1)
 • Open to: Remote and hybrid roles as a Data Analyst, BI Developer, or Analytics Engineer.
 📫 Connect with me on LinkedIn
-
